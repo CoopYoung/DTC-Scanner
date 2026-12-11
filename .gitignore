@@ -1,0 +1,9 @@
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.list
+*.su
+tests/test_decode
